@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VEKR DENTAL – Zubní ordinace Říčany. Komplexní péče o váš úsměv s rodinnou tradicí." />
+  <title>VEKR DENTAL – Zubní ordinace Říčany</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Cormorant Garamond (nadpisy) + DM Sans (tělo textu) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGACE – fixní, schová se při scrollu dolů
+  ═══════════════════════════════════════════ -->
+  <header class="nav" id="mainNav">
+    <div class="nav__inner wrap">
+      <a href="#uvod" class="nav__logo">
+        <span class="nav__logo-main">VEKR</span><span class="nav__logo-dot">·</span><span class="nav__logo-sub">DENTAL</span>
+      </a>
+
+      <button class="nav__burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__menu" id="navMenu">
+        <a href="#uvod"      class="nav__link">Úvod</a>
+        <a href="#o-nas"     class="nav__link">O nás</a>
+        <a href="#cenik"     class="nav__link">Ceník</a>
+        <a href="#aktuality" class="nav__link">Aktuality</a>
+        <a href="#pohotovost" class="nav__link">Pohotovost</a>
+        <a href="#kontakt"   class="nav__link nav__link--cta">Kontakt</a>
+      </nav>
+    </div>
+
+ <!-- ═══════════════════════════════════════════
+       ALERT BAR – upozornění pod navigací
+  ═══════════════════════════════════════════ -->
+
+    <div class="alert-bar">
+  <a href="#aktuality" class="alert-bar__link">
+    Kapacita ordinace je trvale naplněna. Nové pacienty již nepřijímáme. 
+    <span class="alert-bar__more">Více informací zde</span>
+  </a>
+</div>
+  </header>
+
+ 
+ 
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section class="hero" id="uvod">
+      <div class="hero__media">
+        <!--
+        ╔════════════════════════════════════════════════════════╗
+        ║  FOTO – nahraďte src za cestu k vaší fotografii       ║
+        ║  Doporučené rozlišení: min. 1920 × 1080 px            ║
+        ║  Příklad: src="img/ordinace.jpg"                       ║
+        ╚════════════════════════════════════════════════════════╝
+        -->
+        
+        <div class="hero__veil"></div>
+      </div>
+
+      <div class="hero__body wrap">
+        <p class="hero__eyebrow">Zubní ordinace · Říčany</p>
+        <h1 class="hero__title">VEKR<br><em>DENTAL</em></h1>
+        <p class="hero__sub">Komplexní péče o Váš úsměv</p>
+        
+      </div>
+
+      <a href="#o-nas" class="hero__arrow" aria-label="Přejít na O nás">↓</a>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         O NÁS
+    ═══════════════════════════════════════════ -->
+    
+<section class="section bg-light" id="o-nas">
+    <div class="wrap about-layout reveal">
+      
+      <div class="about__text">
+        <span class="label">O nás</span>
+        <h2 class="section__title">Péče s osobním přístupem</h2>
+        <p><br>Naše ordinace se nachází v příjemném prostředí s přátelskou atmosférou.
+            Klademe velký důraz na individuální přístup k našim pacientům.
+            Naším cílem je poskytnout Vám komplexní péči v oblasti stomatologie
+            a zubní protetiky s využitím moderních materiálů a technologií.</p>
+              </div>
+
+      <div class="about-image-box">
+        <img src="kreslo.jpeg" alt="Zubní ordinace VEKR DENTAL" class="about-side-img" />
+      </div>
+
+    </div>
+  </section>
+
+    <!-- ═══════════════════════════════════════════
+         ŽIVOTOPIS DOKTORKY
+    ═══════════════════════════════════════════ -->
+    <section class="section bg-white" id="mudr">
+      <div class="wrap">
+
+        <header class="section__head reveal">          
+          <h2 class="section__title">MUDr. Jana Vekrbauerová</h2>
+        </header>
+
+        <div class="bio-layout reveal">
+          <div class="bio-intro">
+            <p class="bio__role">Zubní lékařka</p>
+            <p class="bio__note">
+              Od počátku svého působení jako zubní lékař se pravidelně zúčastňuje domácích
+              i zahraničních vzdělávacích akcí. 
+            </p>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline__item">
+              <span class="timeline__year">2010 – současnost</span>
+              <span class="timeline__desc">Pravidelná účast na odborných kurzech, stážích a kongresech se zaměřením na moderní trendy.</span>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__year">2009 – 2010</span>
+              <span class="timeline__desc">Upper Croft Dental Clinic &amp; Sedation Centre, Newton Abbot, Devon, UK</span>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__year">2001 – 2009</span>
+              <span class="timeline__desc">Praktický zubní lékař, Kostelec nad Labem</span>
+            </li>            
+            <li class="timeline__item">
+              <span class="timeline__year">1996</span>
+              <span class="timeline__desc">Atestace 1. stupně v oboru stomatologie</span>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__year">1993 – 1999</span>
+              <span class="timeline__desc">Ordinace praktického zubního lékaře, Úvaly u Prahy</span>
+            </li>          
+            <li class="timeline__item">
+              <span class="timeline__year">1988 – 1993</span>
+              <span class="timeline__desc">I. lékařská fakulta Univerzity Karlovy v Praze</span>
+            </li>            
+          </ol>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         NAŠE TECHNOLOGIE (není :())
+    ═══════════════════════════════════════════ -->
+   
+
+    <!-- ═══════════════════════════════════════════
+         CENÍK
+    ═══════════════════════════════════════════ -->
+    <section class="section bg-light" id="cenik">
+      <div class="wrap wrap--narrow">
+
+        <header class="section__head reveal">
+          <span class="label">Ceník</span>
+          <h2 class="section__title">Ceník stomatologických výkonů</h2>
+          <p class="section__sub">platný pro rok 2026</p>
+        </header>
+
+        <div class="price-table-wrap reveal">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th scope="col">Výkon</th>
+                <th scope="col" class="price-col">Cena</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fotokompozitní výplň <span class="note-inline">dle velikosti</span></td>
+                <td class="price-col">1 200 – 2 100 Kč</td>
+              </tr>
+              <tr>
+                <td>Skloinomerní výplň</td>
+                <td class="price-col">800 Kč</td>
+              </tr>
+              <tr>
+                <td>Endodontické ošetření zubu <span class="note-inline">1 kanálek</span></td>
+                <td class="price-col">2 500 Kč</td>
+              </tr>
+              <tr>
+                <td>Světelný čep</td>
+                <td class="price-col">1 800 Kč</td>
+              </tr>
+              <tr>
+                <td>Korunka metalokeramická</td>
+                <td class="price-col">4 900 Kč</td>
+              </tr>
+              <tr>
+                <td>Korunka celokeramická</td>
+                <td class="price-col">6 900 Kč</td>
+              </tr>
+              <tr>
+                <td>Domácí bělení včetně nosičů</td>
+                <td class="price-col">6 000 Kč</td>
+              </tr>
+              <tr>
+                <td>Lokální anestezie</td>
+                <td class="price-col">290 Kč</td>
+              </tr>
+              <tr>
+                <td>Nasazení koferdamu</td>
+                <td class="price-col">400 Kč</td>
+              </tr>
+              <tr>
+                <td>Administrativní úkon</td>
+                <td class="price-col">400 Kč</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="price-disclaimer reveal">
+          Uvedené ceny jsou pouze orientační, konečná cena výkonu se řídí podle velikosti,
+          časové a materiální náročnosti. Kompletní ceník k nahlédnutí v ordinaci.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         AKTUALITY
+    ═══════════════════════════════════════════ -->
+    <section class="section bg-white" id="aktuality">
+    <div class="wrap">
+
+      <header class="section__head reveal">
+        <span class="label">Aktuality</span>
+        <h2 class="section__title">Co je nového</h2>
+      </header>
+
+      <div class="news-grid reveal">
+
+        <article class="news-card">
+          <span class="news-card__tag">Provoz</span>
+          <h3 class="news-card__title">Aktuální provoz</h3>
+          <p class="news-card__body">
+            Aktuální provozní doba je platná podle běžných ordinačních hodin,
+            momentálně nehlásíme žádné změny.
+          </p>
+          <a href="#kontakt" class="news-card__link">Ordinační doba →</a>
+        </article>
+
+        <div class="news-card" id="stop-stav">
+          <span class="news-card__tag">Oznámení</span>
+          <h3 class="news-card__title">Registrace nových pacientů jsou trvale uzavřeny</h3>
+          <div class="news-card__body">
+            <p>Kapacita naší ordinace je trvale naplněna. </p>
+            <p>Žádosti o nové registrace z kapacitních důvodů nepřijímáme a nevedeme ani pořadník náhradníků. Děkujeme za pochopení.</p>
+            
+          </div>
+        </div>
+
+      </div> </div>
+  </section>
+
+    <!-- ═══════════════════════════════════════════
+         Pohotovost
+    ═══════════════════════════════════════════ -->
+    <section class="section bg-light" id="pohotovost" style="border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+      <div class="wrap">
+
+        <header class="section__head">
+          <span class="label label--light">Pohotovost</span>
+          <h2 class="section__title">Kam volat v případě akutních potížích v době naší nepřítomnosti.</h2>
+        </header>
+
+        <div class="emergency-clean-layout">
+          
+          <div class="emergency-clean-card">
+            <p><strong>Městská poliklinika</strong></p>
+            <p>Adresa: Praha 1, Spálená 12</p>
+            <p>Tel.: 222 924 268</p>
+            <br><p>Otevírací doba:</p>
+            <p>Po - čt: 18:00 - 23:30 </p>
+            <p>Pá - so: 16:00 - 6:00</p>
+            <p>So - ne: 7:00 - 6:00</p>
+            <p>Ne - po: 7:00 - 6:00</p>
+            
+          </div>
+
+          <div class="emergency-clean-card">
+            <p><strong>Stomatologická klinika Prague City Dental</strong></p>
+            <p>Adresa: Praha 1, Klimentská 22</p>
+            <p>Tel.: 775 785 222</p>
+            <br><p>Otevírací doba:</p>
+            <p>Po telefonické domluvě</p>            
+          </div>
+
+          <div class="emergency-clean-card">
+            <p><strong>Stomatologická klinika ERPET Medical Centrum</strong></p>
+            <p>Adresa: Praha 1, Pštrosova 10</p>
+            <p>Tel.: 724 511 547</p>
+            <br><p>Otevírací doba:</p>   
+            <p>Po telefonické domluvě</p>
+            <p>So, ne, svátky: 9:00 - 17:00</p>         
+                      
+          </div>
+
+          <div class="emergency-clean-card">
+            <p><strong>Nemocnice Na Františku</strong></p>
+            <p>Adresa: Praha 1, Na Františku 847/8 </p>
+            <p>Tel.: 222 801 346</p>
+            <br><p>Otevírací doba:</p>
+            <p>Po - pá: 17:00 - 22:00</p>  
+            <p>So, ne, svátky: 10:00 - 22:00</p>          
+          </div>
+
+          <div class="emergency-clean-card">
+            <p><strong>Fakultní Thomayerova nemocnice</strong></p>
+            <p>Adresa: Praha 4, Vídeňská 800, pavilon B1 </p>
+            <p>Tel.: 261 083 546</p>
+            <br><p>Otevírací doba:</p>
+            <p>Po - pá: 19:00 - 6:30</p>  
+            <p>So, ne, svátky: 7:30 - 22:30</p>          
+          </div>
+
+          <div class="emergency-clean-card">
+            <p><strong>Stomatologická klinika ARTSTOM</strong></p>
+            <p>Adresa: Praha 9, Nepilova 903/3 </p>
+            <p>Tel.: 777 245 775</p>
+            <br><p>Otevírací doba:</p>
+            <p>Po - pá: 8:00 - 20:00</p>  
+            <p>So, ne, svátky: 8:00 - 20:00</p>          
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         KONTAKT & ORDINAČNÍ DOBA
+    ═══════════════════════════════════════════ -->
+    <section class="section bg-navy" id="kontakt">
+      <div class="wrap contact-grid reveal">
+
+        <!-- Blok: Kontakt -->
+        <div class="contact-col">
+          
+          <h2 class="contact-title">KONTAKT</h2>
+
+          <ul class="contact-list">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
+              <address>Masarykovo nám. 58<br>251 01 Říčany u Prahy<br>2. patro nad lékárnou</address>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.5 11.5 0 003.59.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+              <a href="tel:+420721031919" class="contact-link">+420 721 031 919</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="fill: none;" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <a href="mailto:zuvekr@gmail.com" class="contact-link">zuvekr@gmail.com</a>
+            </li>            
+          </ul>
+          <div class="SMS" style="margin-top: 1.5rem;">
+            <p class="contact-link">Možné objednání přes SMS.</p>
+            <p class="contact-link" style="opacity: 0.7; font-size: 0.9em;">(Pouze pro registrované pacienty)</p>
+          </div>
+
+          <!-- Podmínky ošetření dětí -->
+          <div class="children-note">
+            <p class="children-note__title">Podmínky ošetření dětí</p>
+            <ul class="children-note__list">
+              <li>Ošetření dítěte do 15 let pouze v doprovodu zákonného zástupce (rodiče, pěstoun). Nelze ošetřit v doprovodu staršího sourozence, ostatních příbuzných či známých.</li>
+              <li>Ošetření dítěte ve věku 15–18 let je možné pouze s písemným souhlasem rodiče.</li>
+            </ul>
+          </div>
+        </div>
+        
+          
+        <!-- Oddělovač -->
+        <div class="contact-sep" aria-hidden="true"></div>
+
+        <!-- Blok: Ordinační doba -->
+        <div class="contact-col">
+          
+          <h2 class="contact-title">ORDINAČNÍ DOBA:</h2>
+
+          <table class="hours" aria-label="Ordinační doba">
+            <tbody>
+              <tr><th>Pondělí</th><td>9:00 – 15:00</td></tr>
+              <tr><th>Úterý</th><td>10:00 – 17:30</td></tr>
+              <tr><th>Středa</th><td>8:30 – 14:00</td></tr>
+              <tr><th>Čtvrtek</th><td>10:00 – 17:30</td></tr>
+              <tr><th>Pátek</th><td>9:00 – 13:00</td></tr>
+              <tr class="hours__closed"><th>Sobota – Neděle</th><td>Zavřeno</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       PATIČKA
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+
+    <!--
+    ╔══════════════════════════════════════════════════════════════════╗
+    ║  MAPA – vložte sem iframe z Google Maps                         ║
+    ║                                                                  ║
+    ║  Jak získat iframe:                                              ║
+    ║   1. Otevřete maps.google.com a najděte svou adresu             ║
+    ║   2. Klikněte „Sdílet" → záložka „Vložit mapu"                 ║
+    ║   3. Zkopírujte celý <iframe> kód                               ║
+    ║   4. Nahraďte CELÝ element <div class="map-ph">…</div>          ║
+    ║      za zkopírovaný <iframe width="100%" height="420"           ║
+    ║      style="border:0;" allowfullscreen loading="lazy"           ║
+    ║      referrerpolicy="no-referrer-when-downgrade"                ║
+    ║      src="VÁŠE_URL_Z_GOOGLE_MAPS">                              ║
+    ║      </iframe>                                                   ║
+    ╚══════════════════════════════════════════════════════════════════╝
+    -->
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2565.0213797891593!2d14.653840777602689!3d49.99220862025095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b8950dcad2cb9%3A0x9d47562cbcb5b87b!2sStomatologick%C3%A1%20ordinace!5e0!3m2!1scs!2scz!4v1779526458762!5m2!1scs!2scz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2026 MUDr. Jana Vekrbauerová | IČO: 708 95 350</p>
+      <nav class="footer__nav" aria-label="Patička navigace">
+        <a href="#uvod">Úvod</a>
+        <a href="#o-nas">O nás</a>
+        <a href="#cenik">Ceník</a>
+        <a href="#aktuality">Aktuality</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <script>       
+       /* ── Navigace: schovej při scrollu dolů, ukaž při scrollu nahoru ── */
+    (function () {
+      const nav = document.getElementById('mainNav');
+      let prev = 0;
+      window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        nav.classList.toggle('nav--up',      y > prev && y > 90);
+        nav.classList.toggle('nav--scrolled', y > 50);
+        prev = y;
+      }, { passive: true });
+    })();
+
+    /* ── Hamburger ── */
+    (function () {
+      const btn  = document.getElementById('navBurger');
+      const menu = document.getElementById('navMenu');
+      btn.addEventListener('click', () => {
+        const open = menu.classList.toggle('nav__menu--open');
+        btn.setAttribute('aria-expanded', open);
+        document.body.classList.toggle('no-scroll', open);
+      });
+      menu.querySelectorAll('.nav__link').forEach(l =>
+        l.addEventListener('click', () => {
+          menu.classList.remove('nav__menu--open');
+          btn.setAttribute('aria-expanded', 'false');
+          document.body.classList.remove('no-scroll');
+        })
+      );
+    })();
+
+    /* ── Scroll reveal ── */
+    (function () {
+      const els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(e => e.classList.add('revealed')); return;
+      }
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.add('revealed'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.1 });
+      els.forEach(e => io.observe(e));
+    })();
+
+    /* ── Aktivní link při scrollu ── */
+    (function () {
+      const secs  = document.querySelectorAll('section[id]');
+      const links = document.querySelectorAll('.nav__link');
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            links.forEach(l => l.classList.remove('nav__link--active'));
+            const a = document.querySelector(`.nav__link[href="#${e.target.id}"]`);
+            if (a) a.classList.add('nav__link--active');
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      secs.forEach(s => io.observe(s));
+    })();
+  </script>
+
+</body>
+</html>
